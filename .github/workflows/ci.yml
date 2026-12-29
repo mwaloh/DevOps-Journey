@@ -14,6 +14,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Check Bash script syntax
+        run: bash -n scripts/check-markdown.sh
+
       - name: Check Markdown documentation
         run: bash scripts/check-markdown.sh
 
