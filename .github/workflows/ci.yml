@@ -20,5 +20,8 @@ jobs:
       - name: Check Markdown documentation
         run: bash scripts/check-markdown.sh
 
+      - name: Build Docker image
+        run: docker build -t devops-web:ci ./Day-04/docker-web
+
       - name: Display success message
         run: echo "All CI checks passed!"
